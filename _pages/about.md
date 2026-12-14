@@ -28,6 +28,12 @@ I am a PhD student at [École Polytechnique Fédérale de Lausanne (EPFL)](https
 
 My research focuses on generative modeling, graph machine learning, and graph signal processing. I develop methods that incorporate relational structure and optimization principles to improve inference, generalization, robustness, and computational efficiency. Currently, I am particularly interested in understanding the behavior and developing more efficient/effective flow matching methods for spatiotemporal systems.
 
+<p class="job-callout">
+  <i class="fa-solid fa-briefcase job-callout-icon" aria-hidden="true"></i>
+  I am open to postdoc and research scientist positions <strong>starting in September 2027.</strong>
+  Please feel free to <a href="mailto:zepeng.zhang@epfl.ch">contact me</a> if you know of relevant opportunities.
+</p>
+
 Previously, I received my master's degree at [ShanghaiTech University](https://www.shanghaitech.edu.cn/) 🇨🇳 and B.Eng. degree from [Wuhan University](https://www.whu.edu.cn/) (WHU) 🇨🇳. I also had the opportunity to visit [Peking University](https://english.pku.edu.cn/) (PKU) 🇨🇳 and [City University of Hong Kong](https://www.cityu.edu.hk/) (CityU) 🇭🇰 as a research intern.
 
 I am always open to potential collaborations. Please feel free to drop me an [email](mailto:zepeng.zhang@epfl.ch) if you’re interested.
