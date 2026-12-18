@@ -16,8 +16,8 @@ I study how relational structure can inform generative modeling. I develop flow 
 
 Representative publications:
 
+- [Graph-Spectral Flow Matching for Multivariate Time Series Anomaly Detection](https://arxiv.org/pdf/2609.36765) (ICLR 2027)
 - [Spatiotemporal Imputation with Graph-Informed Flow Matching](https://arxiv.org/pdf/2606.06682) (ICML 2026)
-- [Graph-Spectral Flow Matching for Multivariate Time Series Anomaly Detection](https://arxiv.org/pdf/2609.36765) (Preprint)
 
 <br>
 
